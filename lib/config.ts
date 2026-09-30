@@ -57,6 +57,10 @@ export const PRODUCT_SKU: Record<string, string> = {
   'dessert-choco-cake':      'CAKE-CHOC',
   'bun-white':               'BUN-WHITE',
   'bun-black':               'BUN-BLACK',
+  'bun-white-70':            'BUN-WHITE-70',
+  'bun-black-70':            'BUN-BLACK-70',
+  'bun-white-50':            'BUN-WHITE-50',
+  'bun-black-50':            'BUN-BLACK-50',
 }
 
 export const PRODUCTS: Product[] = [

@@ -80,8 +80,12 @@ const PRODUCTS: P[] = [
   {id:'dessert-cheesecake-sb',   cat:'dessert', name:'Чизкейк «Сан-Себастьян»', sub:'1 порция · 170–185 г', price:210, priceTypyn:21000, unit:'шт', minQty:1, desc:'Легендарный баскский чизкейк с карамелизированной корочкой и нежной кремовой серединой.', photos:[{src:CP('dessert-san-sebastian')}]},
   {id:'dessert-choco-cake',      cat:'dessert', name:'Шоколадный торт',        sub:'1 порция · 170–185 г', price:220, priceTypyn:22000, unit:'шт', minQty:1, desc:'Насыщенный шоколадный десерт с богатым вкусом какао.', photos:[{src:CP('dessert-choco')}]},
   // Булочки
-  {id:'bun-white', cat:'buns', name:'Белая', sub:'140 г', price:30, priceTypyn:3000, unit:'шт', minQty:1, desc:'Мягкая булочка для классических бургеров и сэндвичей.', photos:[{src:CP('bun-white-2')}]},
-  {id:'bun-black', cat:'buns', name:'Чёрная', sub:'140 г', price:32, priceTypyn:3200, unit:'шт', minQty:1, desc:'Эффектная булочка для фирменных и премиальных бургеров.', photos:[{src:CP('bun-black-2')}]},
+  {id:'bun-white', cat:'buns', name:'Белая большая', sub:'140 г', price:30, priceTypyn:3000, unit:'шт', minQty:1, desc:'Для больших бургеров и сытных сэндвичей.', photos:[{src:CP('bun-white-140')}, {src:CP('buns-sizes')}]},
+  {id:'bun-black', cat:'buns', name:'Чёрная большая', sub:'140 г', price:32, priceTypyn:3200, unit:'шт', minQty:1, desc:'Эффектная булочка для фирменных и премиальных бургеров.', photos:[{src:CP('bun-black-140')}, {src:CP('buns-sizes-black')}]},
+  {id:'bun-white-70', cat:'buns', name:'Белая средняя', sub:'70 г', price:19, priceTypyn:1900, unit:'шт', minQty:1, desc:'Для классических бургеров и детского меню.', photos:[{src:CP('bun-white-70')}, {src:CP('buns-sizes')}]},
+  {id:'bun-black-70', cat:'buns', name:'Чёрная средняя', sub:'70 г', price:20, priceTypyn:2000, unit:'шт', minQty:1, desc:'Чёрная булочка для компактных фирменных бургеров.', photos:[{src:CP('bun-black-70')}, {src:CP('buns-sizes-black')}]},
+  {id:'bun-white-50', cat:'buns', name:'Белая маленькая', sub:'50 г', price:16, priceTypyn:1600, unit:'шт', minQty:1, desc:'Для мини-бургеров, слайдеров и кейтеринга.', photos:[{src:CP('bun-white-50')}, {src:CP('buns-sizes')}]},
+  {id:'bun-black-50', cat:'buns', name:'Чёрная маленькая', sub:'50 г', price:17, priceTypyn:1700, unit:'шт', minQty:1, desc:'Чёрная булочка для слайдеров и фуршетных сетов.', photos:[{src:CP('bun-black-50')}, {src:CP('buns-sizes-black')}]},
 ]
 
 const PMAP = Object.fromEntries(PRODUCTS.map(p => [p.id, p]))
