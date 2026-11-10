@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Montserrat, Caveat } from 'next/font/google'
 import ReactDOM from 'react-dom'
 import './globals.css'
 import { SmoothScroll } from '@/components/ui/SmoothScroll'
+import { RefCapture } from '@/components/ui/RefCapture'
 import { SchemaOrg } from './schema'
 
 const cormorant = Cormorant_Garamond({
@@ -70,6 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-full flex flex-col" style={{ background: '#F0EBE3', color: '#222' }}>
         <SchemaOrg />
+        <RefCapture />
         <SmoothScroll>
           {children}
         </SmoothScroll>

@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { CONFIG } from '@/lib/config'
 import { isValidKGPhone } from '@/lib/validate-phone'
+import { getRefCode } from '@/lib/referral'
 import { PhoneField, toFullKGPhone } from '@/components/ui/PhoneField'
 import { useTasting } from '@/lib/tasting-context'
 
@@ -54,6 +55,7 @@ export function TastingModal() {
           phone: fullPhone,
           role: role.trim(),
           city: city.trim(),
+          refCode: getRefCode(),
         }),
       })
       if (!res.ok) {

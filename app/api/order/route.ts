@@ -61,6 +61,7 @@ export async function POST(req: NextRequest) {
       customerPhone:   body.phone,
       customerName:    body.name,
       customerAddress: body.notes || undefined,
+      refCode:         typeof body.refCode === 'string' ? body.refCode : undefined,
       items: (body.items as { productId: string; qty: number }[]).map(i => ({
         productSku: SKU_MAP[i.productId] ?? i.productId.toUpperCase(),
         qtyKg:      i.qty,

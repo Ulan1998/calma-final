@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 import { useCart } from '@/lib/cart-context'
 import { CONFIG, waLink } from '@/lib/config'
 import { isValidKGPhone } from '@/lib/validate-phone'
+import { getRefCode } from '@/lib/referral'
 
 const fmt = (n: number) => n.toLocaleString('ru-RU')
 
@@ -134,6 +135,7 @@ export function CartBar() {
           name: businessName.trim() || recipientName.trim() || phone.trim(),
           notes: address.trim() || undefined,
           items: items.map(i => ({ productId: i.product.id, qty: i.qty })),
+          refCode: getRefCode(),
         }),
       })
       if (!erpRes.ok) {
