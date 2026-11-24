@@ -36,29 +36,40 @@ function frozenPhoto(src: string, whole: [number, number, number], cm: number): 
 
 const PRODUCTS: P[] = [
   // Круассаны без начинки — общее чистое фото, размеры разные по факту веса
-  {id:'plain-micro', cat:'plain',  name:'Микро',             sub:'40 г · 25 шт/кг', price:600, priceTypyn:60000, unit:'кг', minQty:1, desc:'Для кофе-брейков, кейтеринга, фуршетов и дегустационных сетов.',
+  {id:'plain-micro', cat:'plain',  name:'Микро',             sub:'40 г · 25 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Для кофе-брейков, кейтеринга, фуршетов и дегустационных сетов.',
     photos:[readyPhoto(CP('croissant-plain-ready')), frozenPhoto(CP('croissant-frozen-preview'), [10.22,94.11,36.26], 7)]},
-  {id:'plain-mini',  cat:'plain',  name:'Мини',              sub:'60 г · 16–17 шт/кг', price:600, priceTypyn:60000, unit:'кг', minQty:1, desc:'Самый популярный формат для кофеен, завтраков и мини-сэндвичей.',
+  {id:'plain-mini',  cat:'plain',  name:'Мини',              sub:'60 г · 16–17 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Самый популярный формат для кофеен, завтраков и мини-сэндвичей.',
     photos:[readyPhoto(CP('croissant-plain-ready')), frozenPhoto(CP('croissant-frozen-preview'), [10.22,94.11,36.26], 8)]},
-  {id:'plain-mid',   cat:'plain',  name:'Средний',           sub:'90 г · 12–13 шт/кг', price:600, priceTypyn:60000, unit:'кг', minQty:1, desc:'Универсальный размер для завтраков, десертов и классической подачи.',
+  {id:'plain-mid',   cat:'plain',  name:'Средний',           sub:'90 г · 11 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Универсальный размер для завтраков, десертов и классической подачи.',
     photos:[readyPhoto(CP('croissant-plain-ready')), frozenPhoto(CP('croissant-frozen-preview'), [10.22,94.11,36.26], 11)]},
-  {id:'plain-big',   cat:'plain',  name:'Большой',           sub:'120 г · 8–9 шт/кг', price:600, priceTypyn:60000, unit:'кг', minQty:1, desc:'Для сытных завтраков, авторских сэндвичей и основных блюд.',
+  {id:'plain-big',   cat:'plain',  name:'Большой',           sub:'120 г · 8–9 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Для сытных завтраков, авторских сэндвичей и основных блюд.',
     photos:[readyPhoto(CP('croissant-plain-ready')), frozenPhoto(CP('croissant-frozen-preview'), [10.22,94.11,36.26], 13)]},
-  {id:'plain-xl',    cat:'plain',  name:'XL',                sub:'150 г · 6–7 шт/кг', price:600, priceTypyn:60000, unit:'кг', minQty:1, desc:'Максимальный размер для эффектной подачи и фирменных блюд.',
+  {id:'plain-xl',    cat:'plain',  name:'XL',                sub:'150 г · 6–7 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Максимальный размер для эффектной подачи и фирменных блюд.',
     photos:[readyPhoto(CP('croissant-plain-ready')), frozenPhoto(CP('croissant-frozen-preview'), [10.22,94.11,36.26], 16)]},
   // Круассаны с начинкой — слайдер "готовый / замороженный"
-  {id:'chocolate',     cat:'filled', name:'Шоколад',         sub:'100 г · 10 шт/кг', price:700, priceTypyn:70000, unit:'кг', minQty:1, desc:'Начинка из термостабильного бельгийского шоколада.',
+  {id:'chocolate',     cat:'filled', name:'Шоколад',         sub:'100 г · 10 шт/кг', price:820, priceTypyn:82000, unit:'кг', minQty:1, desc:'Начинка из термостабильного бельгийского шоколада.',
     photos:[readyPhoto(CP('croissant-chocolate-ready')), frozenPhoto(CP('croissant-chocolate-frozen'), [9.39,99.91,40.68], 13)]},
-  {id:'hotdog',        cat:'filled', name:'Хот-дог',         sub:'120 г · 8 шт/кг', price:700, priceTypyn:70000, unit:'кг', minQty:1, desc:'Начинка из халяльной сливочной сосиски.',
+  {id:'hotdog',        cat:'filled', name:'Хот-дог',         sub:'120 г · 8–9 шт/кг', price:820, priceTypyn:82000, unit:'кг', minQty:1, desc:'Начинка из халяльной сливочной сосиски.',
     photos:[readyPhoto(CP('croissant-hotdog-ready')), frozenPhoto(CP('croissant-hotdog-frozen'), [11.6,92.27,40.12], 13)]},
-  {id:'curd-berry',    cat:'filled', name:'Клубника',        sub:'100 г · 10 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Сочная творожно-ягодная начинка с натуральным вкусом клубники.',
+  {id:'curd-berry',    cat:'filled', name:'Клубника',        sub:'120 г · 8–9 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Сочная творожно-ягодная начинка с натуральным вкусом клубники.',
     photos:[readyPhoto(CP('croissant-curd-strawberry-ready')), frozenPhoto(CP('croissant-curd-strawberry-frozen'), [10.04,99.91,40.54], 12)]},
-  {id:'vanilla',       cat:'filled', name:'Ваниль',          sub:'100 г · 10 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Нежная сливочно-ванильная начинка с мягким кремовым вкусом.',
+  {id:'vanilla',       cat:'filled', name:'Ваниль',          sub:'115 г · 8–9 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Нежная сливочно-ванильная начинка с мягким кремовым вкусом.',
     photos:[readyPhoto(CP('croissant-vanilla-ready')), frozenPhoto(CP('croissant-vanilla-frozen'), [13.9,97.33,42.27], 12)]},
   {id:'curd',          cat:'filled', name:'Творог',          sub:'100 г · 10 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Нежная творожная начинка с мягким сливочным вкусом.',
     photos:[readyPhoto(CP('croissant-curd-ready')), frozenPhoto(CP('croissant-curd-frozen'), [10.41,96.69,38.88], 12)]},
-  {id:'curd-orange',   cat:'filled', name:'Апельсин',        sub:'100 г · 10 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Освежающая творожно-цитрусовая начинка с лёгкой апельсиновой кислинкой.',
+  {id:'curd-orange',   cat:'filled', name:'Апельсин',        sub:'120 г · 8–9 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Освежающая творожно-цитрусовая начинка с лёгкой апельсиновой кислинкой.',
     photos:[readyPhoto(CP('croissant-curd-orange-ready')), frozenPhoto(CP('croissant-curd-orange-frozen'), [10.41,97.88,38.05], 12)]},
+  {id:'curd-cherry',   cat:'filled', name:'Вишня',           sub:'120 г · 8–9 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Творожная начинка с вишней.',
+    photos:[readyPhoto(CP('croissant-cherry-curd-ready'))]},
+  {id:'curd-apricot',  cat:'filled', name:'Абрикос',         sub:'120 г · 8–9 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Творожная начинка с абрикосом.',
+    photos:[readyPhoto(CP('croissant-apricot-curd-ready'))]},
+  // Слоёные изделия
+  {id:'puff-poppy',    cat:'puff', name:'Слойка с маком (восьмёрка)', sub:'60 г · 16–17 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Слоёная восьмёрка с маковой начинкой.', photos:[{src:CP('puff-poppy-eight')}]},
+  {id:'puff-bow',      cat:'puff', name:'Бантик',                     sub:'60 г · 16–17 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Слоёный бантик с сахаром.', photos:[{src:CP('puff-bantik')}]},
+  {id:'snail-raisin',  cat:'puff', name:'Улитка с заварным кремом и изюмом', sub:'70 г · 14 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Улитка с заварным кремом и изюмом.', photos:[{src:CP('puff-snail-raisin')}]},
+  {id:'snail-walnut',  cat:'puff', name:'Улитка с грецким орехом и заварным кремом', sub:'70 г · 14 шт/кг', price:750, priceTypyn:75000, unit:'кг', minQty:1, desc:'Улитка с заварным кремом и грецким орехом.', photos:[{src:CP('puff-snail-walnut')}]},
+  {id:'puff-danish',   cat:'puff', name:'Даниш (конвертик)',          sub:'45 г · 22 шт/кг', price:650, priceTypyn:65000, unit:'кг', minQty:1, desc:'Слоёный конвертик.', photos:[{src:CP('puff-danish')}]},
+  {id:'puff-swiss',    cat:'puff', name:'Швейцарская слойка',         sub:'94 г · 11 шт/кг', price:850, priceTypyn:85000, unit:'кг', minQty:1, desc:'Слойка с заварным кремом и шоколадом.', photos:[{src:CP('puff-swiss')}]},
   // Супы
   {id:'soup-borsch',   cat:'soups', name:'Борщ',           sub:'500 г', price:290, priceTypyn:29000, unit:'шт', minQty:1, photos:[{src:B[1]}]},
   {id:'soup-solyanka', cat:'soups', name:'Солянка',        sub:'500 г', price:290, priceTypyn:29000, unit:'шт', minQty:1, photos:[{src:B[2]}]},
@@ -70,7 +81,6 @@ const PRODUCTS: P[] = [
   // Тесто — одна фотография, без слайдера и без стрелок
   {id:'dough-croissant', cat:'dough', name:'Для круассанов',   sub:'1 кг', price:600, priceTypyn:60000, unit:'кг', minQty:1, desc:'Подходит для круассанов, данишей, слоек и другой венской выпечки.', photos:[{src:CP('dough-croissant')}]},
   {id:'dough-napoleon',  cat:'dough', name:'Для «Наполеона»',  sub:'1 кг', price:550, priceTypyn:55000, unit:'кг', minQty:1, desc:'Бездрожжевое слоёное тесто для тортов, пирожных и десертов.', photos:[{src:CP('dough-napoleon')}]},
-  {id:'dough-samsa',     cat:'dough', name:'Для самсы',        sub:'1 кг', price:250, priceTypyn:25000, unit:'кг', minQty:1, desc:'Для самсы, пирожков и другой несладкой выпечки.', photos:[{src:CP('dough-samsa')}]},
   // Киш
   {id:'quiche-chicken', cat:'quiche', name:'Курица-грибы', sub:'', price:600, priceTypyn:60000, unit:'шт', minQty:1, photos:[{src:B[1]}]},
   {id:'quiche-salmon',  cat:'quiche', name:'Лосось-грибы', sub:'', price:600, priceTypyn:60000, unit:'шт', minQty:1, photos:[{src:B[2]}]},
@@ -80,12 +90,12 @@ const PRODUCTS: P[] = [
   {id:'dessert-cheesecake-sb',   cat:'dessert', name:'Чизкейк «Сан-Себастьян»', sub:'1 порция · 170–185 г', price:210, priceTypyn:21000, unit:'шт', minQty:1, desc:'Легендарный баскский чизкейк с карамелизированной корочкой и нежной кремовой серединой.', photos:[{src:CP('dessert-san-sebastian')}]},
   {id:'dessert-choco-cake',      cat:'dessert', name:'Шоколадный торт',        sub:'1 порция · 170–185 г', price:220, priceTypyn:22000, unit:'шт', minQty:1, desc:'Насыщенный шоколадный десерт с богатым вкусом какао.', photos:[{src:CP('dessert-choco')}]},
   // Булочки
-  {id:'bun-white', cat:'buns', name:'Белая большая', sub:'140 г', price:30, priceTypyn:3000, unit:'шт', minQty:1, desc:'Для больших бургеров и сытных сэндвичей.', photos:[{src:CP('bun-white-140')}, {src:CP('buns-sizes')}]},
-  {id:'bun-black', cat:'buns', name:'Чёрная большая', sub:'140 г', price:32, priceTypyn:3200, unit:'шт', minQty:1, desc:'Эффектная булочка для фирменных и премиальных бургеров.', photos:[{src:CP('bun-black-140')}, {src:CP('buns-sizes-black')}]},
-  {id:'bun-white-70', cat:'buns', name:'Белая средняя', sub:'70 г', price:19, priceTypyn:1900, unit:'шт', minQty:1, desc:'Для классических бургеров и детского меню.', photos:[{src:CP('bun-white-70')}, {src:CP('buns-sizes')}]},
-  {id:'bun-black-70', cat:'buns', name:'Чёрная средняя', sub:'70 г', price:20, priceTypyn:2000, unit:'шт', minQty:1, desc:'Чёрная булочка для компактных фирменных бургеров.', photos:[{src:CP('bun-black-70')}, {src:CP('buns-sizes-black')}]},
-  {id:'bun-white-50', cat:'buns', name:'Белая маленькая', sub:'50 г', price:16, priceTypyn:1600, unit:'шт', minQty:1, desc:'Для мини-бургеров, слайдеров и кейтеринга.', photos:[{src:CP('bun-white-50')}, {src:CP('buns-sizes')}]},
-  {id:'bun-black-50', cat:'buns', name:'Чёрная маленькая', sub:'50 г', price:17, priceTypyn:1700, unit:'шт', minQty:1, desc:'Чёрная булочка для слайдеров и фуршетных сетов.', photos:[{src:CP('bun-black-50')}, {src:CP('buns-sizes-black')}]},
+  {id:'bun-white', cat:'buns', name:'Белая большая', sub:'140 г', price:35, priceTypyn:3500, unit:'шт', minQty:1, desc:'Для больших бургеров и сытных сэндвичей.', photos:[{src:CP('bun-white-140')}, {src:CP('buns-sizes')}]},
+  {id:'bun-black', cat:'buns', name:'Чёрная большая', sub:'140 г', price:38, priceTypyn:3800, unit:'шт', minQty:1, desc:'Эффектная булочка для фирменных и премиальных бургеров.', photos:[{src:CP('bun-black-140')}, {src:CP('buns-sizes-black')}]},
+  {id:'bun-white-70', cat:'buns', name:'Белая средняя', sub:'70 г', price:25, priceTypyn:2500, unit:'шт', minQty:1, desc:'Для классических бургеров и детского меню.', photos:[{src:CP('bun-white-70')}, {src:CP('buns-sizes')}]},
+  {id:'bun-black-70', cat:'buns', name:'Чёрная средняя', sub:'70 г', price:28, priceTypyn:2800, unit:'шт', minQty:1, desc:'Чёрная булочка для компактных фирменных бургеров.', photos:[{src:CP('bun-black-70')}, {src:CP('buns-sizes-black')}]},
+  {id:'bun-white-50', cat:'buns', name:'Белая маленькая', sub:'50 г', price:20, priceTypyn:2000, unit:'шт', minQty:1, desc:'Для мини-бургеров, слайдеров и кейтеринга.', photos:[{src:CP('bun-white-50')}, {src:CP('buns-sizes')}]},
+  {id:'bun-black-50', cat:'buns', name:'Чёрная маленькая', sub:'50 г', price:22, priceTypyn:2200, unit:'шт', minQty:1, desc:'Чёрная булочка для слайдеров и фуршетных сетов.', photos:[{src:CP('bun-black-50')}, {src:CP('buns-sizes-black')}]},
 ]
 
 const PMAP = Object.fromEntries(PRODUCTS.map(p => [p.id, p]))
@@ -96,7 +106,7 @@ type CatDef = { id: string; label: string; icon: string; subs: SubDef[]; groups?
 
 const CATS: CatDef[] = [
   { id:'croissants', label:'Замороженные круассаны', icon:'🥐',
-    subs:[{id:'plain',label:'Без начинки'},{id:'filled',label:'С начинкой'}] },
+    subs:[{id:'plain',label:'Без начинки'},{id:'filled',label:'С начинкой'},{id:'puff',label:'Слоёные изделия'}] },
   { id:'dough',      label:'Тесто',                   icon:'🫓', subs:[{id:'dough',label:null}] },
   { id:'buns',       label:'Булочки для бургеров',                 icon:'🥯', subs:[{id:'buns',label:null}] },
   { id:'dessert',    label:'Десерты',                 icon:'🍰', subs:[{id:'dessert',label:null}] },
