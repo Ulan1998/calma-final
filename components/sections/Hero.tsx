@@ -4,7 +4,7 @@ import { motion } from 'framer-motion'
 import { EASE } from '@/lib/motion'
 
 const STATS = [
-  { value: '7 кг',     label: 'бесплатная доставка' },
+  { value: 'от 15 кг', label: 'бесплатная доставка по Бишкеку' },
   { value: 'от 3 кг',  label: 'минимальный заказ' },
   { value: '2 минуты', label: 'заказ через сайт' },
 ]
