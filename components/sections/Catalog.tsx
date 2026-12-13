@@ -84,8 +84,6 @@ const PRODUCTS: P[] = [
   // Киш
   {id:'quiche-chicken', cat:'quiche', name:'Курица-грибы', sub:'', price:600, priceTypyn:60000, unit:'шт', minQty:1, photos:[{src:B[1]}]},
   {id:'quiche-salmon',  cat:'quiche', name:'Лосось-грибы', sub:'', price:600, priceTypyn:60000, unit:'шт', minQty:1, photos:[{src:B[2]}]},
-  // Десерты
-  {id:'dessert-choco-cake',      cat:'dessert', name:'Шоколадный торт',        sub:'1 порция · 170–185 г', price:220, priceTypyn:22000, unit:'шт', minQty:1, desc:'Насыщенный шоколадный десерт с богатым вкусом какао.', photos:[{src:CP('dessert-choco')}]},
   // Булочки
   {id:'bun-white', cat:'buns', name:'Белая большая', sub:'140 г', price:35, priceTypyn:3500, unit:'шт', minQty:1, desc:'Для больших бургеров и сытных сэндвичей.', photos:[{src:CP('bun-white-140')}, {src:CP('buns-sizes')}]},
   {id:'bun-black', cat:'buns', name:'Чёрная большая', sub:'140 г', price:38, priceTypyn:3800, unit:'шт', minQty:1, desc:'Эффектная булочка для фирменных и премиальных бургеров.', photos:[{src:CP('bun-black-140')}, {src:CP('buns-sizes-black')}]},
@@ -106,7 +104,6 @@ const CATS: CatDef[] = [
     subs:[{id:'plain',label:'Без начинки'},{id:'filled',label:'С начинкой'},{id:'puff',label:'Слоёные изделия'}] },
   { id:'dough',      label:'Тесто',                   icon:'🫓', subs:[{id:'dough',label:null}] },
   { id:'buns',       label:'Булочки для бургеров',                 icon:'🥯', subs:[{id:'buns',label:null}] },
-  { id:'dessert',    label:'Десерты',                 icon:'🍰', subs:[{id:'dessert',label:null}] },
 ]
 
 const fmt = (n: number) => n.toLocaleString('ru-RU')
