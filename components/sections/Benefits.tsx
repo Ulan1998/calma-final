@@ -30,7 +30,7 @@ const BENEFITS = [
   },
   {
     title: 'Расширяете меню без крупных вложений',
-    text: 'Круассаны, слоёное тесто, булочки для бургеров и чизкейки — всё у одного поставщика.',
+    text: 'Круассаны, слоёное тесто и булочки для бургеров — всё у одного поставщика.',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" style={{ width: '100%', height: '100%' }}>
         <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/>

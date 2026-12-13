@@ -55,7 +55,7 @@ export function Hero() {
             className="font-body text-[var(--color-muted)] mb-3 md:mb-6"
             style={{ fontSize: 'clamp(0.85rem, 1.2vw, 1rem)', lineHeight: 1.55, textWrap: 'balance' }}
           >
-            Замороженные круассаны, слоёное тесто, булочки для бургеров и чизкейки для HoReCa
+            Замороженные круассаны, слоёное тесто и булочки для бургеров — для HoReCa
           </motion.p>
 
           {/* Stats card */}
